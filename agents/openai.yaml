@@ -1,0 +1,6 @@
+interface:
+  display_name: "Presentation Design"
+  short_description: "PowerPoint layouts, diagrams and visual design standards"
+  default_prompt: "Apply $presentation-design to the presentation brief."
+policy:
+  allow_implicit_invocation: true
