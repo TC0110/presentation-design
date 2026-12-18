@@ -21,3 +21,9 @@ The skill is available as `$presentation-design` in a new Codex session. Slide c
 ## Documentation
 
 The [layout catalogue](references/layouts.md) pairs each diagram with a question it can answer. The [design guide](references/design.md) specifies the grid, typography, colour palette and spacing.
+
+## Development
+
+Provision development dependencies with `python -m pip install --only-binary=:all: -r requirements-dev.txt` using Python 3.11 or later before offline work. Run `python -B tools/verify.py` from the repository root. The checks cover skill metadata, catalogue positions, local Markdown references, PNG decoding and decoder regression tests. Review reference sheets visually for layout and legibility.
+
+See the [development isolation guide](docs/development-isolation.md) for unattended work. After publishing the workflow, require the `verify-skill` check and pull requests in the protection rules for `main`. Review bypass permissions.
