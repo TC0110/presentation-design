@@ -1,8 +1,18 @@
 # Presentation Design
 
-A Codex skill for designing PowerPoint presentations. The layout catalogue covers 24 ways to present project structures, comparisons, processes, data, plans and conclusions.
+A Codex skill for designing PowerPoint presentations. The layout catalogue covers 28 ways to open a talk and present project structures, comparisons, processes, data, plans and conclusions.
 
-![Title slide, project structure, shared responsibilities and milestones](references/structure.png)
+## Five opening layouts
+
+The skill picks a cover to suit the material and carries the typography, colours and margins of the content slides through to the opening. You can also request **Wide title**, **Centred title**, **Sequence**, **Comparison** or **Theme split** by name.
+
+![Wide title and Centred title above Sequence and Comparison](references/openings.png)
+
+**Theme split** appears at the top left below. Dashed squares reserve space for optional icons. Finished slides use symbols that fit the subject or omit them entirely.
+
+![Theme split, project structure, shared responsibilities and milestones](references/structure.png)
+
+## Processes and data
 
 ![Decision branches, parallel tasks, feedback loops and handovers](references/processes.png)
 

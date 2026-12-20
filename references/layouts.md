@@ -1,12 +1,23 @@
 # Layout catalogue
 
-Each reference sheet contains four widescreen layouts. The short lines indicate text length and weight. The diagrams show how the elements relate to one another.
+Each reference sheet contains four widescreen layouts. The short lines indicate text length and weight. Dashed squares mark optional [icon placeholders](design.md#icon-placeholders). The diagrams show how the elements relate to one another.
+
+## [Openings](openings.png)
+
+Choose among these four covers and the **Theme split** under [Structure](structure.png). See the [opening layouts](design.md#opening-layouts) for sizing and alignment.
+
+| Position | Question | Composition |
+| --- | --- | --- |
+| Top left | Does the title need room for several phrases? | **Wide title** gives a left-aligned title the full width on white, with a fine rule above the supporting text. |
+| Top right | Can a short statement or question stand alone? | **Centred title** sets a compact white title and optional pale blue supporting text on navy. |
+| Bottom left | Which stages will the talk follow? | **Sequence** places the title on navy above a line of labelled milestones on white. |
+| Bottom right | Which two subjects will the talk compare? | **Comparison** gives both subjects equal space and repeats the colour mapping used in the body. |
 
 ## [Structure](structure.png)
 
 | Position | Question | Composition |
 | --- | --- | --- |
-| Top left | What is the subject? | Place the title and subtitle on white. Use a small set of symbols on the navy panel to introduce the main themes. |
+| Top left | Which themes introduce the subject? | **Theme split** places the title on white and two or three theme labels on navy. Each icon position is optional. |
 | Top right | How does the project meet its objectives? | State the objective in a narrow panel. Connect inputs, the central activity and outputs in the wider panel. |
 | Bottom left | Who contributes to the outcome? | Arrange equal segments around the shared objective. Associate each colour with a role and a specific contribution. |
 | Bottom right | Which events changed the course of the project? | Place dates and short descriptions next to timeline markers. Reserve a warm accent for a turning point. |
