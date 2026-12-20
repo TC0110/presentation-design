@@ -1,11 +1,17 @@
 ---
 name: presentation-design
-description: Design or revise PowerPoint presentations, individual slides and slide layouts. Use for diagram selection, visual hierarchy, typography, layout and visual review.
+description: Design or revise PowerPoint presentations, title slides and individual layouts. Use for cover selection, diagrams, visual hierarchy, typography and visual review.
 ---
 
 # Presentation Design
 
 Each slide should make one relationship clear. An approved template or explicit design brief takes precedence over the default style. Extensions to an existing presentation should preserve its grid and typography.
+
+## Opening slide
+
+For a new deck or a requested cover, choose **one** of the [five opening layouts](references/design.md#opening-layouts) to suit the title and the material in the deck. Inspect the [opening sheet](references/openings.png) and the [theme split](references/structure.png) at top left. No layout is the default. When several fit, vary the choice from the last deck visible in context unless the brief calls for a matching series.
+
+Carry the body slides’ type, colours and alignment through to the cover. Throughout the deck, treat dashed squares as optional icon positions. Choose a simple monochrome symbol specific to the adjacent label, or omit the icon and close the gap. Never copy a reference icon or leave a placeholder in a finished slide.
 
 ## Design procedure
 
@@ -17,4 +23,4 @@ Each slide should make one relationship clear. An approved template or explicit 
 
 ## Visual review
 
-Review rendered thumbnails for consistent alignment and visual hierarchy. At presentation size, trace each connector to its destination and check for clipping, overlaps and legibility. Verify chart values, units, sources and any requested attribution against the brief.
+Review the opening beside a content slide for consistent typography, margins and colour use. Check that each icon fits its label and that no empty slots remain. Review rendered thumbnails for alignment and visual hierarchy. At presentation size, trace each connector to its destination and check for clipping, overlaps and legibility. Verify chart values, units, sources and any requested attribution against the brief.
